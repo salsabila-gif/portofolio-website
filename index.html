@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salsabila | Portfolio</title>
+
+  <!-- Box Icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Scroll Reveal JS -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script>
+    ScrollReveal({
+      reset: true,
+      distance: '60px',
+      duration: 1500,
+      delay: 200
+    });
+    
+    ScrollReveal().reveal('.home-content, .heading', { origin: 'top' });
+    ScrollReveal().reveal('.home-img, .services-container, .portfolio-box, .contact form', { origin: 'bottom' });
+    ScrollReveal().reveal('.home-content h1, .about-img', { origin: 'left' });
+    ScrollReveal().reveal('.home-content p, .about-content', { origin: 'right' });
+  </script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <a href="#" class="logo">Portfolio</a>
+    <i class='bx bx-menu' id="menu-icon"></i>
+    <nav class="navbar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <h3>Hello, It's Me</h3>
+      <h1>Salsabila</h1>
+      <h3>And I'm a <span>Frontend Developer</span></h3>
+      <p>Saya adalah mahasiswa Teknologi Informasi yang memiliki minat besar dalam pengembangan web. Fokus utama saya
+        adalah membuat antarmuka web modern, responsif, dan user-friendly.</p>
+      <div class="social-media">
+        <a href="#"><i class='bx bxl-facebook'></i></a>
+        <a href="#"><i class='bx bxl-twitter'></i></a>
+        <a href="#"><i class='bx bxl-instagram'></i></a>
+        <a href="#"><i class='bx bxl-linkedin-square'></i></a>
+      </div>
+      <a href="#" class="btn dark">Download CV</a>
+    </div>
+    <div class="home-img">
+      <img src="portofolio1.png" alt="Profile">
+    </div>
+  </section>
+
+    <!-- About Section -->
+<section class="about" id="about">
+  <div class="about-container">
+    
+    <!-- Foto Profil -->
+    <div class="about-img">
+      <img src="portofolio1.png" alt="Foto Salsabila">
+    </div>
+
+    <!-- Teks -->
+    <div class="about-text">
+      <h2>About <span>Me</span> 👩‍💻</h2>
+      <h3>Frontend Developer | UI/UX Enthusiast</h3>
+      <p>
+        Saya adalah mahasiswa Teknologi Informasi yang memiliki passion besar dalam pengembangan web. 
+        Fokus saya adalah menciptakan antarmuka modern, responsif, dan user-friendly 
+        yang mampu memberikan pengalaman terbaik bagi pengguna.
+      </p>
+      <a href="#portfolio" class="btn">Read More</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <h2 class="heading">My <span>Services</span></h2>
+    <div class="services-container">
+      <div class="services-box">
+        <i class="bx bx-code-alt"></i>
+        <h3>Web Development</h3>
+        <p>Membuat website responsif dan dinamis menggunakan HTML, CSS, dan JavaScript.</p>
+      </div>
+      <div class="services-box">
+        <i class="bx bxs-paint"></i>
+        <h3>UI/UX Design</h3>
+        <p>Mendesain tampilan website yang menarik dan mudah digunakan.</p>
+      </div>
+      <div class="services-box">
+        <i class="bx bx-mobile"></i>
+        <h3>Mobile Friendly</h3>
+        <p>Optimasi untuk tampilan website yang nyaman di semua ukuran layar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects">
+  <h2 class="section-title">Latest Projects</h2>
+  <div class="projects-container">
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <img src="project1.png.png" alt="Coffee Shop Website" class="project-img">
+      <h3>Coffee Shop Website</h3>
+      <p>Landing page modern untuk bisnis Coffee Shop.</p>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <img src="project2.png.png" alt="Portfolio Website" class="project-img">
+      <h3>Portfolio Website</h3>
+      <p>Website sekolah dengan profil, program, galeri, dan informasi lengkap.</p>
+    </div>
+
+    <!-- Project 3 -->
+<div class="project-card">
+  <img src="project3.png.png" alt="Website Kalkulator" class="project-img">
+  <h3>Website Kalkulator</h3>
+  <p>Website kalkulator edukatif dengan tampilan sederhana dan interaktif untuk mendukung pembelajaran.</p>
+</div>
+
+
+  </div>
+</section>
+
+
+  <!-- Contact -->
+<section class="contact" id="contact">
+  <h2 class="heading">Contact <span>Me!</span></h2>
+  
+  <form action="#">
+    <!-- Input Box 1 -->
+    <div class="input-box">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+    </div>
+
+    <!-- Input Box 2 -->
+    <div class="input-box">
+      <input type="number" placeholder="Phone Number" required>
+      <input type="text" placeholder="Email Subject">
+    </div>
+
+    <!-- Textarea -->
+    <div class="input-box">
+      <textarea placeholder="Your Message" required></textarea>
+    </div>
+
+    <!-- Button -->
+    <input type="submit" value="Send Message" class="btn dark">
+  </form>
+</section>
+
+
+  <!-- JS for Navbar Toggle -->
+  <script>
+    let menuIcon = document.querySelector('#menu-icon');
+    let navbar = document.querySelector('.navbar');
+
+    menuIcon.onclick = () => {
+      navbar.classList.toggle('active');
+    };
+  </script>
+</body>
+</html>
